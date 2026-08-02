@@ -1,6 +1,6 @@
 # Network Troubleshooting Toolkit
 
-A command-line network troubleshooting application built with Python. This project provides basic network diagnostic tools that can help users identify and troubleshoot connectivity issues.
+A simple command-line network troubleshooting application built with Python. This project was created to help reinforce Python fundamentals while exploring common networking and troubleshooting tasks.
 
 ## Features
 
@@ -14,42 +14,36 @@ A command-line network troubleshooting application built with Python. This proje
 ## Technologies Used
 
 - Python 3
-- Socket Module
-- Subprocess Module
-- Platform Module
-- Datetime Module
+- socket
+- subprocess
+- platform
+- datetime
 
-## Skills Demonstrated
+## What I Practiced
 
-- Python programming
-- Functions and modular code
-- User input validation
-- Error handling
-- File operations
-- Socket programming
-- Network troubleshooting concepts
+- Writing and organizing Python functions
+- Working with user input
+- Basic error handling
+- Reading and writing files
+- Using Python modules
+- Applying basic networking concepts
 
 ## How to Run
 
-1. Make sure Python 3 is installed on your computer.
-
-2. Download the file:
-
-`network_toolkit.py`
-
-3. Open a terminal or command prompt in the folder containing the file.
-
+1. Make sure Python 3 is installed.
+2. Download `network_toolkit.py`.
+3. Open a terminal or command prompt in the project folder.
 4. Run:
 
 ```bash
 python network_toolkit.py
 ```
 
-5. Follow the menu prompts to use the toolkit.
+5. Follow the on-screen menu.
 
 ## Example Menu
 
-```text
+```
 === Network Troubleshooting Toolkit ===
 
 1. Show my computer name
@@ -63,11 +57,11 @@ python network_toolkit.py
 
 ## Future Improvements
 
-- Public IP address lookup
-- Traceroute functionality
+- Add public IP address lookup
+- Add traceroute functionality
 - Export reports to PDF
-- Network speed testing
-- GUI version using Tkinter
+- Add network speed testing
+- Create a graphical interface with Tkinter
 
 ## Author
 
